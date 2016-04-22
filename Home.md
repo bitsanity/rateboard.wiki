@@ -1,2 +1,1 @@
-Screen shot:
-![screenshot](http://preview.tinyurl.com/zldsolx)
+[Screenshot](http://tinyurl.com/zldsolx)
